@@ -1,0 +1,17 @@
+# Virtual Environment
+.venv/
+.env.example/
+
+# Python
+__pycache__/
+*.py[cod]
+
+# Environment Variables
+.env
+
+# VS Code
+.vscode/
+
+# Uploads
+uploads/*
+!uploads/.gitkeep
